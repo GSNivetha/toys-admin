@@ -1,0 +1,4 @@
+# Secrets
+server/config/serviceAccountKey.json
+*.json
+.env
